@@ -5,22 +5,27 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="blue"
     tools:context=".MainActivity">
 
     <Button
         android:id="@+id/button"
         android:layout_width="218dp"
         android:layout_height="68dp"
+        android:layout_marginStart="96dp"
+        android:layout_marginTop="429dp"
         android:text="Create Menu Slot"
-        tools:layout_editor_absoluteX="96dp"
-        tools:layout_editor_absoluteY="429dp" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
 
     <Button
-        android:id="@+id/button3"
+        android:id="@+id/button1"
         android:layout_width="218dp"
         android:layout_height="68dp"
+        android:layout_marginStart="96dp"
+        android:layout_marginBottom="136dp"
         android:text="Saved"
-        tools:layout_editor_absoluteX="96dp"
-        tools:layout_editor_absoluteY="527dp" />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
